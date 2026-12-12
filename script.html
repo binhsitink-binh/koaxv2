@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050906">
+  <title>Nhận Key · Koax Script</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="koax-style.css">
+  <script src="koax-config.js"></script>
+  <script src="koax-api.js" defer></script>
+  <script src="key-page.js" defer></script>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+  <header class="nav">
+    <a class="brand" href="index.html" aria-label="Koax Key Center">
+      <span class="logo-mark">K</span>
+      <span><span class="brand-main">Koax <em>Script</em></span><span class="brand-sub">KEY CENTER · BY BINHSITINK</span></span>
+    </a>
+  </header>
+
+  <main class="main-wrap">
+    <section class="panel key-panel">
+      <div class="center"><span class="eyebrow"><span class="dot"></span> KOAX KEY CENTER</span></div>
+      <h1>Key của <span class="green">bạn</span></h1>
+      <p class="intro">Key FREE chỉ hiển thị sau khi Gate tạo Flow ID hợp lệ. Hãy sao chép và lưu lại.</p>
+
+      <label class="field-label" for="key-value">YOUR KOAX KEY</label>
+      <div class="keybox">
+        <span class="key-symbol">◇</span>
+        <code id="key-value">ĐAng Kạo Key</code>
+        <button class="copy-btn" id="copy-key" type="button">Sao chép</button>
+      </div>
+      <div class="meta-grid">
+        <div class="meta-item"><small>LOẠI KEY</small><b id="key-type">FREE</b></div>
+        <div class="meta-item"><small>HẠN SỬ DỤNG</small><b id="key-expiry">Đang tải...</b></div>
+      </div>
+      <p class="status" id="copy-status" role="status" aria-live="polite"></p>
+      <div class="notice"><b>ⓘ Lưu ý:</b> Key chỉ liên kết với một browser ID. Không chia sẻ key cho người khác.</div>
+      <div class="divider"></div>
+      <p class="support">Cần hỗ trợ? <a id="discord-link" href="https://discord.com/" target="_blank" rel="noopener noreferrer">Liên hệ Admin Koax</a></p>
+      <div class="foot">KOAX SCRIPT · BY BINHSITINK</div>
+    </section>
+  </main>
+</body>
+</html>
